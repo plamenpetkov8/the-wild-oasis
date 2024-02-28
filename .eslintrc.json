@@ -1,0 +1,4 @@
+{
+  // Extends eslint with all react eslint rules
+  "extends": "react-app"
+}
